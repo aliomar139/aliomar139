@@ -8,7 +8,7 @@
 
 Hi, I'm Ali, a computer science graduate in Beirut. I build mobile and web apps, and I'm now exploring machine learning and data science in my Master's at Lebanese University.
 
-<a href="https://www.linkedin.com/in/ali-omar-0b5874291/"><picture><source media="(prefers-color-scheme: dark)" srcset="images/linkedin-dark.svg"><img src="images/linkedin-light.svg" height="46" alt="LinkedIn"></picture></a> &nbsp;<a href="mailto:aliyomar630@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="images/email-dark.svg"><img src="images/email-light.svg" height="46" alt="Email me"></picture></a>
+<a href="mailto:aliyomar630@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="images/email-dark.svg"><img src="images/email-light.svg" height="46" alt="Email me"></picture></a>
 
 ## <picture><img src="images/mobile.svg" width="40" height="40" align="absmiddle" alt=""></picture> Mobile
 

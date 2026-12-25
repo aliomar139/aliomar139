@@ -18,7 +18,7 @@ I've done an internship in mobile development. These two Android apps are person
 <a href="https://github.com/aliomar139/NeverMiss"><img src="images/nevermiss.webp" width="403" alt="NeverMiss: read a notification after you swiped it away. Two phones show the notification history and a saved chat."></a> &nbsp; <a href="https://github.com/aliomar139/KDownloader"><img src="images/kdownloader.webp" width="403" alt="KDownloader: save video or audio from a link. Two phones show the format list and the download history."></a>
 
 **[NeverMiss](https://github.com/aliomar139/NeverMiss)** is a notification history for Android that also lists the times it wasn't recording. It has no internet permission, so nothing leaves the phone. [Download the app](https://github.com/aliomar139/NeverMiss/releases/latest)<br>
-`Kotlin` `Jetpack Compose` `Room`
+`Kotlin` `Jetpack Compose` `Room`
 
 **[KDownloader](https://github.com/aliomar139/KDownloader)** does the downloading and converting on the phone itself, with yt-dlp and FFmpeg, not on a server. [Download the app](https://github.com/aliomar139/KDownloader/releases/latest)<br>
 `Java` `Room` `FFmpeg`
@@ -33,7 +33,7 @@ I've had plenty of practice building complete web apps, usually with React in fr
 `React` `TypeScript` `FastAPI` `DuckDB`
 
 **[NVMS CyberGuard](https://github.com/aliomar139/NVMS)** finds the devices on your network, checks them with Nmap, Nuclei, OWASP ZAP and ffuf, and lists the worst problem first. It started as a group project; this version, with a new interface, access roles and a simpler setup, is mine.<br>
-`React` `Node.js` `Express` `MongoDB` `Tailwind CSS`
+`React` `Node.js` `Express` `MongoDB` `Tailwind CSS`
 
 Earlier, I did [eight front-end projects](https://github.com/aliomar139/Elevvo-FrontEnd-Internship-Tasks) in an internship at Elevvo.
 

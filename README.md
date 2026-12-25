@@ -2,7 +2,7 @@
 
 I'm a computer science graduate in Beirut, now doing a Master's in Data Science for Risk Analysis at Lebanese University. I work on search, machine learning and Android apps, in Python (scikit-learn, PyTorch, FastAPI), JavaScript and TypeScript with React, and Kotlin and Java.
 
-You can try each project below yourself, and its README says where it falls short. For work or questions, write to [aliyomar630@gmail.com](mailto:aliyomar630@gmail.com).
+You can try each project below yourself, and its README says where it falls short. For work or questions, write to [aliyomar630@gmail.com](mailto:aliyomar630@gmail.com) or find me on [LinkedIn](https://www.linkedin.com/in/ali-omar-0b5874291/).
 
 ### In your browser
 
